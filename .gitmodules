@@ -1,0 +1,4 @@
+[submodule "semaphore-fork-helpers"]
+	path = semaphore-fork-helpers
+	url = ssh://git@gitea.sumpfgottheit.cloud:29418/saf/semaphore-fork-helpers.git
+	branch = upstream/v2.18.5
